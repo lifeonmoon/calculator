@@ -36,7 +36,7 @@ This project demonstrates the fundamentals of Python programming—functions, co
 Steps to install and run the project
 
 1 Clone the repository
-git clone https://github.com/your-username/python-calculator.git
+git clone https://github.com/lifeonmoon/calculator
 
 2 Move into the project directory
 cd python-calculator
